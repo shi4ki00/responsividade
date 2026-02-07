@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    padding: 4px;
+}
+
+.imagem-hall{
+    width: 500px;
+}
+
+.conteudo{
+    display: flex;
+}
+.imagem{
+    display: none;
+}
+
+@media (max-width: 800px){
+    .texto-conteudo p{
+        min-width: 350px;
+        max-width: 500px;
+    }
+
+    .conteudo{
+        flex-direction: column-reverse;
+    }
+
+    .titulo-principal{
+        text-align: center;
+    }
+
+    .letras{
+        display: none;
+    }
+
+    .imagem{
+        width: 200px;
+        display: flex;
+    }
+    .img{
+        justify-items: center;
+    }
+}
